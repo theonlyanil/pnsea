@@ -1,0 +1,17 @@
+# Ignore everything recursively
+/*
+# Unignore specific files and directories in the root
+!/pnsea/
+!/tests/
+
+!/LICENSE
+!/README.md
+!/requirements.txt
+!/setup.py
+!/usage.py
+!/pyproject.toml
+!/.github/
+
+
+# Ignore pycache recursively
+**/__pycache__/
