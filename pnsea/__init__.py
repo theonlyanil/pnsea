@@ -1,4 +1,4 @@
 from .nse import NSE
-from .nsesession import NSESession
+from .nsesession import NSESession, NSERequestError
 
-__all__ = ['NSE']
+__all__ = ['NSE', 'NSERequestError']
