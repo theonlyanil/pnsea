@@ -15,7 +15,7 @@ requires-python = ">=3.8"
 keywords = ["nse", "india", "stock-market", "trading", "options-chain", "finance"]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
+    "License :: Other/Proprietary License",
     "Operating System :: OS Independent",
     "Topic :: Office/Business :: Financial :: Investment",
 ]
